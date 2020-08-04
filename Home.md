@@ -1,1 +1,1 @@
-Welcome to the python3-libgpiod-rpi wiki!
+For development environment setup instructions, see the sidebar.
